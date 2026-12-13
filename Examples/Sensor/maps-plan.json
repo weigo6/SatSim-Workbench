@@ -1,0 +1,364 @@
+{
+  "items": [
+    {
+      "key": "utc",
+      "value": "2026-01-15T12:00:00Z"
+    },
+    {
+      "key": "seed",
+      "value": "42"
+    },
+    {
+      "key": "siteMode",
+      "value": "ground"
+    },
+    {
+      "key": "lat",
+      "value": "31.23"
+    },
+    {
+      "key": "lon",
+      "value": "121.47"
+    },
+    {
+      "key": "alt",
+      "value": "0.02"
+    },
+    {
+      "key": "siteTle",
+      "value": ""
+    },
+    {
+      "key": "siteEpoch",
+      "value": ""
+    },
+    {
+      "key": "sitePosition",
+      "value": "7000, 0, 0"
+    },
+    {
+      "key": "siteVelocity",
+      "value": "0, 7.546, 0"
+    },
+    {
+      "key": "siteJson",
+      "value": "{\"lat\":31.23,\"lon\":121.47,\"alt\":0.02}"
+    },
+    {
+      "key": "trackMode",
+      "value": "radec"
+    },
+    {
+      "key": "ra",
+      "value": "83.82"
+    },
+    {
+      "key": "dec",
+      "value": "-5.39"
+    },
+    {
+      "key": "az",
+      "value": "180"
+    },
+    {
+      "key": "el",
+      "value": "60"
+    },
+    {
+      "key": "roll",
+      "value": "0"
+    },
+    {
+      "key": "trackSource",
+      "value": "target"
+    },
+    {
+      "key": "trackTle",
+      "value": ""
+    },
+    {
+      "key": "trackEpoch",
+      "value": ""
+    },
+    {
+      "key": "trackPosition",
+      "value": "42164, 0, 0"
+    },
+    {
+      "key": "trackVelocity",
+      "value": "0, 3.0747, 0"
+    },
+    {
+      "key": "trackJson",
+      "value": "{\"mode\":\"radec\",\"ra\":[83.82,83.83],\"dec\":-5.39}"
+    },
+    {
+      "key": "targetMode",
+      "value": "none"
+    },
+    {
+      "key": "targetTle",
+      "value": ""
+    },
+    {
+      "key": "targetPosition",
+      "value": "42164, 0, 0"
+    },
+    {
+      "key": "targetVelocity",
+      "value": "0, 3.0747, 0"
+    },
+    {
+      "key": "targetEpoch",
+      "value": ""
+    },
+    {
+      "key": "targetName",
+      "value": "Object-01"
+    },
+    {
+      "key": "origin",
+      "value": "0.5, 0.5"
+    },
+    {
+      "key": "speed",
+      "value": "3, 12"
+    },
+    {
+      "key": "brightness",
+      "value": "mv"
+    },
+    {
+      "key": "mv",
+      "value": "9"
+    },
+    {
+      "key": "diameter",
+      "value": "2"
+    },
+    {
+      "key": "albedo",
+      "value": "0.3"
+    },
+    {
+      "key": "targetJson",
+      "value": "[{\"mode\":\"line\",\"name\":\"Test-1\",\"origin\":[0.5,0.5],\"velocity\":[0,12],\"mv\":9}]"
+    },
+    {
+      "key": "cameraMode",
+      "value": "form"
+    },
+    {
+      "key": "width",
+      "value": "128"
+    },
+    {
+      "key": "height",
+      "value": "96"
+    },
+    {
+      "key": "x_fov",
+      "value": "0.4"
+    },
+    {
+      "key": "y_fov",
+      "value": "0.3"
+    },
+    {
+      "key": "exposure",
+      "value": "2"
+    },
+    {
+      "key": "gap",
+      "value": "0"
+    },
+    {
+      "key": "frames",
+      "value": "1"
+    },
+    {
+      "key": "zeropoint",
+      "value": "18"
+    },
+    {
+      "key": "sky",
+      "value": "22"
+    },
+    {
+      "key": "darkCurrent",
+      "value": "0.3"
+    },
+    {
+      "key": "readNoise",
+      "value": "5"
+    },
+    {
+      "key": "gain",
+      "value": "1.5"
+    },
+    {
+      "key": "fullWell",
+      "value": "60000"
+    },
+    {
+      "key": "fpaBias",
+      "value": "100"
+    },
+    {
+      "key": "a2dBias",
+      "value": "10"
+    },
+    {
+      "key": "psf",
+      "value": "gaussian"
+    },
+    {
+      "key": "eod",
+      "value": "0.5"
+    },
+    {
+      "key": "apertureMm",
+      "value": "100"
+    },
+    {
+      "key": "obscurationRatio",
+      "value": "0"
+    },
+    {
+      "key": "wavelengthNm",
+      "value": "550"
+    },
+    {
+      "key": "cameraJson",
+      "value": "{\"width\":640,\"height\":480,\"x_fov\":2,\"y_fov\":1.5,\"time\":{\"exposure\":1,\"gap\":0},\"num_frames\":1}"
+    },
+    {
+      "key": "render",
+      "value": "epsf"
+    },
+    {
+      "key": "osf",
+      "value": "3"
+    },
+    {
+      "key": "kernel",
+      "value": "17"
+    },
+    {
+      "key": "padding",
+      "value": "16"
+    },
+    {
+      "key": "temporal",
+      "value": "auto"
+    },
+    {
+      "key": "threshold",
+      "value": "14"
+    },
+    {
+      "key": "truth",
+      "value": "true"
+    },
+    {
+      "key": "segmentation",
+      "value": "false"
+    },
+    {
+      "key": "stars",
+      "value": "true"
+    },
+    {
+      "key": "boxes",
+      "value": "false"
+    },
+    {
+      "key": "shadow",
+      "value": "false"
+    },
+    {
+      "key": "aberration",
+      "value": "true"
+    },
+    {
+      "key": "light",
+      "value": "true"
+    },
+    {
+      "key": "deflect",
+      "value": "false"
+    },
+    {
+      "key": "enhance",
+      "value": "true"
+    },
+    {
+      "key": "calibration",
+      "value": "on"
+    },
+    {
+      "key": "gainMap",
+      "value": "gain.npy"
+    },
+    {
+      "key": "biasMap",
+      "value": "bias.fits"
+    },
+    {
+      "key": "darkMap",
+      "value": "dark.npy"
+    },
+    {
+      "key": "skyMode",
+      "value": "map"
+    },
+    {
+      "key": "skyRate",
+      "value": "5"
+    },
+    {
+      "key": "skyDose",
+      "value": "5"
+    },
+    {
+      "key": "skyLuminance",
+      "value": "0.000174"
+    },
+    {
+      "key": "skyMap",
+      "value": "sky.fit"
+    },
+    {
+      "key": "skyglow",
+      "value": ""
+    },
+    {
+      "key": "strayMode",
+      "value": "map"
+    },
+    {
+      "key": "strayRate",
+      "value": "0"
+    },
+    {
+      "key": "strayMap",
+      "value": "stray.npy"
+    },
+    {
+      "key": "moon",
+      "value": "false"
+    },
+    {
+      "key": "twilight",
+      "value": "false"
+    },
+    {
+      "key": "daytime",
+      "value": "none"
+    },
+    {
+      "key": "skyJson",
+      "value": "{\"galactic\":22,\"skyglow\":20.5,\"stray\":1.2,\"moon\":{\"mode\":\"krisciunas-schaefer\"},\"twilight\":{\"mode\":\"patat\"},\"daytime\":{\"mode\":\"hosek-wilkie\"}}"
+    }
+  ]
+}

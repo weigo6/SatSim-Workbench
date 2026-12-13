@@ -1,0 +1,123 @@
+.work {
+    flex-grow: 1; background-color: #f1f5f6; color: #172728; font-size: 15px;
+    --line: #dde5e6; --muted: #56696d; --accent: #006b62; --wash: #d5f2eb;
+}
+.work .unity-text-element {color: #1c2b2d; font-size: 15px;}
+.row {flex-direction: row; align-items: center;}
+.grow {flex-grow: 1; flex-basis: 0; min-width: 0; min-height: 0;}
+.header,.footer {height: 72px; padding: 0 24px; background-color: #ffffff;}
+.header {border-bottom-width: 1px; border-bottom-color: var(--line);}
+.symbol {margin-right: 10px; width: 38px; height: 38px; overflow: hidden; border-radius: 9px;}
+.work .brand {font-size: 23px; -unity-font-style: bold; color: #122a2b;}
+.work .muted,.work .hint {font-size: 13px; color: var(--muted);}
+.work .btn {
+    margin: 0 0 0 8px; height: 38px; padding: 0 16px; border-radius: 19px; border-width: 0;
+    background-image: none; background-color: #e5eeef; color: #164741;
+    -unity-text-align: middle-center; font-size: 14px;
+}
+.work .plain {background-color: transparent; color: var(--accent);}
+.work .outline {background-color: transparent; color: var(--accent); border-width: 1px; border-color: #91a7a4;}
+.work .btn:hover {background-color: #dcecea; color: #004f46;}
+.work .btn:active {background-color: #c0e4dc;}
+.work .btn:disabled {opacity: 0.43;}
+.navGroup {margin-left: 36px;}
+.work .nav {margin: 0 2px; background-color: transparent; font-size: 15px; color: #4d5d60; padding: 0 13px;}
+.work .chosen {color: #004f47; background-color: var(--wash); -unity-font-style: bold;}
+.main {flex-grow: 1; flex-basis: 0; min-height: 0; align-items: stretch; padding: 18px 22px;}
+.panel {background-color: white; border-radius: 18px; overflow: hidden;}
+.settings {width: 452px; margin-right: 18px;}
+.tabs,.tools {height: 56px; border-bottom-width: 1px; border-bottom-color: var(--line); padding: 0 10px;}
+.work .tab {height: 55px; padding: 0; margin: 0; border-bottom-width: 3px; border-bottom-color: transparent;
+    background-color: transparent; border-radius: 0; color: var(--muted); font-size: 14px;}
+.work .tab.active {color: var(--accent); border-bottom-color: var(--accent); -unity-font-style: bold;}
+.page {padding: 0 20px 22px;}
+.work .heading {font-size: 16px; -unity-font-style: bold; margin: 24px 0 10px; color: #172728;}
+.work .hint {white-space: normal; margin: 6px 0 4px;}
+.work .data {color: #006058; font-size: 14px; margin: 4px 0;}
+.inputRow {min-height: 44px;}
+.work .fieldLabel {width: 142px; color: #46595c; font-size: 14px; margin: 0;}
+.work .field,.work .mapPath,.work .multi,.work .search {margin: 3px 0; min-height: 37px;}
+.work .multi {height: 184px;}
+.work .unity-text-field__input {
+    background-color: #f6f8f9; border-width: 1px; border-color: #c4d0d2; border-radius: 7px;
+    padding: 5px 10px; color: #15282a; -unity-text-align: middle-left;
+}
+.work .unity-text-field__input,.work .unity-text-field,.work .unity-text-element {
+    --unity-cursor-color: #064964; --unity-selection-color: rgba(24, 131, 221, 0.31);
+}
+.work .editing .unity-text-field__input {background-color: #fff; border-color: var(--accent);}
+.work .unity-text-field__input--placeholder {color: #5e7374;}
+.work .multi .unity-text-field__input {white-space: normal; -unity-text-align: upper-left;}
+.choices {margin: 3px 0 9px; flex-wrap: wrap;}
+.work .option {padding: 0 9px; margin: 2px 5px 2px 0; min-width: 76px; height: 35px; flex-basis: auto;
+    font-size: 13px; background-color: #eff3f4; color: #425558; border-radius: 9px;}
+.work .option.active {background-color: var(--wash); color: #005046; -unity-font-style: bold;}
+.work .option:hover,.work .toggle:hover,.work .chapter:hover,.work .nav:hover,.work .tab:hover {background-color:#e2efee;}
+.work .toggle {margin: 2px 0; -unity-text-align: middle-left; background-color: #f5f7f8; color: #506267; border-radius: 9px; padding-left: 10px;}
+.work .toggle.on {background-color: #e3f4ef; color: #005d54;}
+.tools {padding: 0 18px;}
+.work .section {font-size: 16px; -unity-font-style: bold;}
+.work .badge {font-size: 12px; color: #16665e; background-color: #e2f4ef; padding: 4px 9px; border-radius: 8px; margin-left: 10px;}
+.work .small {font-size: 13px; height: 32px; padding: 0 11px;}
+.work .count {font-size: 13px; margin-left: 8px;}
+.matt {background-color: #070a0e; align-items: center; justify-content: center; overflow: hidden;}
+.image {width: 100%; height: 100%; flex-shrink: 0;}
+.actions {height: 54px; padding: 0 18px;}
+.work .metrics {font-size: 13px; color: #405458; white-space: normal; padding: 14px 18px; border-top-color: var(--line); border-top-width: 1px;}
+.footer {border-top-width: 1px; border-top-color: var(--line);}
+.work .status {font-size: 14px; color: #385955; white-space: normal; max-height: 62px; overflow: hidden;}
+.work .error {color: #b72921;}
+.work .primary {height: 42px; border-radius: 21px; background-color: var(--accent); color: white; font-size: 15px; -unity-font-style: bold; min-width: 136px;}
+.work .primary:hover {background-color: #00574f; color: white;}
+.work .stop {background-color: #9b382c;}
+.work .unity-scroller--vertical {width: 10px; min-width: 10px; margin: 4px 2px; background-color: transparent;}
+.work .unity-scroller__low-button,.work .unity-scroller__high-button,.work .unity-scroller .unity-base-slider__dragger-border {display: none;}
+.work .unity-scroller .unity-base-slider__tracker {background-image: none; background-color: transparent; border-width: 0;}
+.work .unity-scroller .unity-base-slider__dragger {background-image: none; background-color: #cad5d6; width: 6px; border-radius: 3px; border-width: 0;}
+.work .unity-scroller .unity-base-slider__dragger:hover {background-color: #96a9a9;}
+.work .h1 {font-size: 23px; -unity-font-style: bold; margin: 0;}
+.guideRail {width: 270px; padding: 24px 14px 14px; margin-right: 18px;}
+.guideRail .h1 {margin-left: 10px;}
+.work .search {margin: 16px 8px;}
+.work .chapter {margin: 1px 4px; height: 38px; -unity-text-align: middle-left; background-color: transparent; color: #435659;}
+.work .chapter.chosen {background-color: var(--wash); color: #00544b;}
+.article {padding: 28px 42px;}
+.work .paragraph {font-size: 16px; white-space: normal; color: #344649; margin: 7px 0;}
+.work .subhead {font-size: 17px; -unity-font-style: bold; color: #00645a; margin: 23px 0 5px;}
+.chapterFoot,.pathFoot {height: 68px; border-top-width: 1px; border-top-color: var(--line); padding: 0 22px;}
+.pathHead {padding: 20px 28px 4px;}
+.work .intro {margin: 2px 28px 14px;}
+.location {min-height: 66px; margin: 0 28px; border-top-width: 1px; border-top-color: var(--line);}
+.pathName {width: 284px;}
+.work .key {font-size: 15px; -unity-font-style: bold; margin-bottom: 4px;}
+.compact .main {padding: 10px;}
+.compact .settings {width: 386px; margin-right: 10px;}
+.compact .page {padding: 0 12px 14px;}
+.compact .fieldLabel {width: 125px;}
+.compact .btn {padding: 0 6px; margin-left: 3px;}
+.compact .header,.compact .footer {height: 60px; padding: 0 12px;}
+.compact .navGroup {margin-left: 12px;}
+.compact .pathName {width: 216px;}
+.compact .location {margin: 0 14px;}
+.compact .guideRail {width: 225px; margin-right: 10px;}
+.compact .article {padding: 24px;}
+.skyRail {width: 294px; margin-left: 16px;}
+.skyAdjust {padding: 16px 22px 4px;}
+.skyLayers {margin: 0 0 18px;}
+.skyLayers .nav {margin: 0 6px 0 0; padding: 0 13px;}
+.work .skySlider {height: 24px; margin: 1px 0 2px;}
+.work .skySlider .unity-base-slider__tracker {position: absolute; top: 50%; bottom: auto; left: 0; right: 0; height: 4px; margin: -2px 0 0 0; background-color: #d5e8e5; border-width: 0; border-radius: 3px;}
+.work .skySlider .unity-base-slider__dragger {position: absolute; top: 50%; bottom: auto; margin: -7px 0 0 0; width: 14px; height: 14px; border-radius: 7px; background-color: var(--accent); border-width: 0;}
+.work .skySlider .unity-base-slider__dragger-border {display: none;}
+.work .skyNote {white-space: normal; margin: 0 0 8px;}
+.work .skyStatus {overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+.work .atlasPanel .tools {padding: 0 15px;}
+.work .atlasPanel .small {margin-left: 4px; padding: 0 10px;}
+.work .atlasPanel .key {font-size: 14px;}
+.work .skyRail .primary {margin: 0;}
+.compact .skyRail {width: 238px; margin-left: 8px;}
+.compact .skyAdjust {padding: 12px;}
+.compact .atlasPanel .tools {padding: 0 7px;}
+.compact .atlasPanel .small {padding: 0 6px;}
+.compact .atlasPanel .badge,.compact .atlasHelp {display: none;}
+.compact .skyLayers .nav {padding: 0 9px;}

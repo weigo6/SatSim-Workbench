@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "sim": {
+    "mode": "epsf",
+    "spacial_osf": 3,
+    "padding": 16,
+    "epsf": {
+      "kernel_size": 17
+    },
+    "temporal_osf": "auto",
+    "enable_profiler": true,
+    "apply_star_wrap_around": false,
+    "samples": 1,
+    "save_ground_truth": true,
+    "save_jpeg": true,
+    "save_movie": false,
+    "save_czml": false,
+    "save_segmentation": false,
+    "show_obs_boxes": false,
+    "show_star_boxes": false,
+    "save_star_annotations": true,
+    "star_annotation_threshold": 14.0,
+    "enable_earth_shadow": false,
+    "enable_light_transit": true,
+    "enable_deflection": false,
+    "enable_stellar_aberration": true,
+    "star_catalog_query_mode": "frame"
+  },
+  "fpa": {
+    "width": 640,
+    "height": 480,
+    "x_fov": 2.0,
+    "y_fov": 1.5,
+    "flip_left_right": false,
+    "flip_up_down": false,
+    "gain": 1.0,
+    "bias": 100.0,
+    "dark_current": 0.3,
+    "zeropoint": 18.0,
+    "a2d": {
+      "response": "linear",
+      "dtype": "uint16",
+      "fwc": 60000.0,
+      "gain": 1.5,
+      "bias": 10.0
+    },
+    "noise": {
+      "read": 5.0,
+      "electronic": 0
+    },
+    "psf": {
+      "mode": "gaussian",
+      "eod": 0.5
+    },
+    "time": {
+      "exposure": 1.0,
+      "gap": 0.0
+    },
+    "num_frames": 1
+  },
+  "background": {
+    "stray": {
+      "mode": "none"
+    },
+    "galactic": 22.0
+  },
+  "geometry": {
+    "time": [
+      2026,
+      1,
+      15,
+      12,
+      0,
+      0.0
+    ],
+    "stars": {
+      "mode": "sstr7",
+      "path": "data/sstrc7",
+      "motion": {
+        "mode": "none"
+      }
+    },
+    "obs": {
+      "mode": "list",
+      "list": [
+        {
+          "mode": "line",
+          "origin": [
+            0.3,
+            0.3
+          ],
+          "velocity": [
+            0,
+            2
+          ],
+          "mv": 8
+        },
+        {
+          "mode": "line",
+          "origin": [
+            0.6,
+            0.6
+          ],
+          "velocity": [
+            1,
+            0
+          ],
+          "mv": 10
+        }
+      ]
+    },
+    "site": {
+      "epoch": [
+        2026,
+        1,
+        15,
+        12,
+        0,
+        0
+      ],
+      "seconds_from_epoch": [
+        -1,
+        0,
+        1,
+        2
+      ],
+      "positions": [
+        [
+          7000,
+          -7.546,
+          0
+        ],
+        [
+          7000,
+          0.0,
+          0
+        ],
+        [
+          7000,
+          7.546,
+          0
+        ],
+        [
+          7000,
+          15.092,
+          0
+        ]
+      ],
+      "velocities": [
+        [
+          0,
+          7.546,
+          0
+        ],
+        [
+          0,
+          7.546,
+          0
+        ],
+        [
+          0,
+          7.546,
+          0
+        ],
+        [
+          0,
+          7.546,
+          0
+        ]
+      ],
+      "track": {
+        "mode": "radec",
+        "ra": [
+          83.82,
+          83.83
+        ],
+        "dec": -5.39
+      },
+      "gimbal": {
+        "rotation": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "width": 640,
+  "height": 480,
+  "x_fov": 2.0,
+  "y_fov": 1.5,
+  "flip_left_right": false,
+  "flip_up_down": false,
+  "gain": 1.0,
+  "bias": 100.0,
+  "dark_current": 0.3,
+  "zeropoint": 18.0,
+  "a2d": {
+    "response": "linear",
+    "dtype": "uint16",
+    "fwc": 60000.0,
+    "gain": 1.5,
+    "bias": 10.0
+  },
+  "noise": {
+    "read": 5.0,
+    "electronic": 0
+  },
+  "psf": {
+    "mode": "gaussian",
+    "eod": 0.5
+  },
+  "time": {
+    "exposure": 1.0,
+    "gap": 0.0
+  },
+  "num_frames": 1
+}

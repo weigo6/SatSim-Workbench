@@ -1,0 +1,8 @@
+{
+  "python": ".venv/Scripts/python.exe",
+  "ephemeris": "data/skyfield/de421.bsp",
+  "catalog": "data/sstrc7",
+  "galaxy": "data/milkyway.png",
+  "output": "Runs",
+  "cache": ""
+}

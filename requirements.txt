@@ -1,0 +1,2 @@
+# Install the desired CPU or CUDA build of torch first (see README.md).
+satsim @ git+https://github.com/weigo6/satsim.git@c86a9c8f83d5dafa10d6c5ffd3dcdcd5f7399a7f

@@ -1,0 +1,14 @@
+{
+  "galactic": 22,
+  "skyglow": 20.5,
+  "stray": 1.2,
+  "moon": {
+    "mode": "krisciunas-schaefer"
+  },
+  "twilight": {
+    "mode": "patat"
+  },
+  "daytime": {
+    "mode": "hosek-wilkie"
+  }
+}
